@@ -1,0 +1,7 @@
+.prog-card { background:white; border-radius:12px; overflow:hidden; box-shadow: 0 20px 40px rgba(2,6,23,0.06); display:flex; flex-direction:column; }
+.prog-card img { width:100%; height:160px; object-fit:cover; }
+.prog-body { padding:18px; display:flex; flex-direction:column; gap:10px; }
+.prog-body h3 { font-size:18px; }
+.prog-desc { color:#6B7280; font-size:13px; }
+.prog-actions { display:flex; justify-content:space-between; align-items:center; margin-top:6px; }
+.prog-link { color:#0B74FF; font-weight:600; text-decoration:none; }

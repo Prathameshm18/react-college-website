@@ -1,0 +1,148 @@
+/* Section background color to match image */
+.testimonials-section {
+    padding: 80px 0;
+    background-color: #F5F5F5; /* Light gray background */
+}
+
+/* Needed to position the absolute arrows relative to the container content */
+.testimonial-container-relative {
+    position: relative;
+    max-width: 1000px; /* Restrict width so arrows don't get too far apart */
+}
+
+/* --- Header Styling --- */
+.title-box {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.title-box p {
+    color: #212EA0;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.title-box h2 {
+    font-size: 36px;
+    color: #000F38;
+    margin-top: 10px;
+    font-weight: 800;
+}
+
+/* --- Slider & Card Layout --- */
+
+/* Slick slider specific fix to add gap between slides */
+.slide-padding-wrapper {
+    padding: 0 15px; /* Adds spacing between the two visible cards */
+    box-sizing: border-box;
+}
+
+.testimonial-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* Soft shadow */
+    /* Ensures all cards are the same height based on content */
+    height: 100%; 
+    min-height: 250px; 
+}
+
+/* User Info (Image + Name) */
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-info img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 4px solid #212EA0; /* Thick blue border matching image */
+    object-fit: cover;
+}
+
+.user-info h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #212EA0;
+    margin-bottom: 5px;
+}
+
+.user-info span {
+    font-size: 14px;
+    color: #676767;
+}
+
+.user-text {
+    color: #676767;
+    line-height: 1.6;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* --- Custom Arrow Button Styling --- */
+.slider-arrow {
+    position: absolute;
+    top: 55%; /* Vertically centered relative to the cards */
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #212EA0; /* Dark Blue background */
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: 0.3s ease;
+    padding-bottom: 4px; /* slight adjustment for HTML arrow character alignment */
+}
+
+.slider-arrow:hover {
+    background-color: #000F38; /* Slightly darker on hover */
+}
+
+/* Position Left Arrow */
+.arrow-prev {
+    left: -60px; /* Move outside the container to the left */
+}
+
+/* Position Right Arrow */
+.arrow-next {
+    right: -60px; /* Move outside the container to the right */
+}
+
+
+/* --- Mobile Responsive --- */
+@media (max-width: 850px) {
+    .testimonial-container-relative {
+        max-width: 85%; /* Gives space for arrows on smaller screens */
+    }
+    
+    /* Bring arrows closer on smaller screens */
+    .arrow-prev { left: -45px; }
+    .arrow-next { right: -45px; }
+
+    .testimonial-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+    /* On very small screens, hide arrows or put them below */
+    /* For this design, let's keep them but make them smaller */
+    .slider-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+    .arrow-prev { left: -30px; }
+    .arrow-next { right: -30px; }
+}
